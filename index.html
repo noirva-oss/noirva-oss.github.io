@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Noirva | Websites, Branding, Social Media &amp; Video</title>
 <meta name="description" content="Noirva creates websites, branding, social content and videos for growing businesses.">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
 --bg:#07070a;--gold:#e8c468;--gold2:#f7e3a8;--gold3:#a9823a;
@@ -52,9 +52,8 @@ nav a:hover{color:var(--gold)}
 .chip{position:absolute;padding:13px 17px;font-size:13px;color:var(--txt);box-shadow:0 18px 40px rgba(0,0,0,.55)}
 .chip b{display:block;font-family:Syne;font-size:21px;font-weight:800;color:var(--gold)}
 .c1{left:-10px;bottom:46px}
-.c2{right:-6px;top:40px}
 .marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.025);overflow:hidden}
-.marq .row{display:flex;gap:46px;padding:16px 0;white-space:nowrap;animation:slide 26s linear infinite;font-family:Syne;font-weight:700;font-size:15px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+.marq .row{display:flex;gap:46px;padding:16px 0;white-space:nowrap;animation:slide 26s linear infinite;font-family:Syne;font-weight:700;font-size:15px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase;width:max-content}
 .marq .row span{display:flex;align-items:center;gap:46px}
 .marq .row span:after{content:"\2726";color:var(--gold)}
 @keyframes slide{to{transform:translateX(-50%)}}
@@ -89,10 +88,13 @@ section{padding:80px 0}
 .work{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .work a{display:block;overflow:hidden;position:relative;border-radius:22px;border:1px solid var(--line);transition:.25s}
 .work a:hover{border-color:rgba(232,196,104,.45);transform:translateY(-4px)}
-.work img{width:100%;height:230px;object-fit:cover;transition:.5s}
+.work img{width:100%;height:260px;object-fit:cover;transition:.5s}
 .work a:hover img{transform:scale(1.07)}
 .work .cap{position:absolute;left:0;right:0;bottom:0;padding:18px;font-size:13px;color:var(--mute);background:linear-gradient(transparent,rgba(7,7,10,.92) 55%);backdrop-filter:blur(2px)}
 .work .cap b{display:block;color:var(--txt);font-family:Syne;font-size:17px;font-weight:700;margin-bottom:2px}
+.work .cap u{display:inline-block;margin-top:6px;color:var(--gold);font-weight:700;text-decoration:none;font-size:13px}
+.badge{position:absolute;top:14px;left:14px;z-index:2;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#140f03;background:linear-gradient(100deg,var(--gold2),var(--gold3));padding:5px 11px;border-radius:999px}
+.badge.soon{background:rgba(255,255,255,.14);color:var(--txt);backdrop-filter:blur(8px)}
 .note{text-align:center;margin-top:20px;font-size:13px;color:var(--mute)}
 .faq{max-width:780px;margin:0 auto}
 details{padding:20px 24px;margin-bottom:12px}
@@ -124,7 +126,6 @@ nav ul.open{display:flex}
 .shot{padding:0}
 .shot img{height:200px}
 .c1{left:8px;bottom:-14px}
-.c2{display:none}
 .g3,.work{grid-template-columns:1fr}
 .fg{grid-template-columns:1fr 1fr}
 section{padding:56px 0}
@@ -183,7 +184,6 @@ section{padding:56px 0}
 <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80" alt="Website design work on a laptop">
 </div>
 <div class="chip glass c1"><b>3 days</b>to your first draft</div>
-<div class="chip glass c2"><b>5.0</b>rating placeholder</div>
 </div>
 </div>
 </div>
@@ -282,7 +282,7 @@ section{padding:56px 0}
 <div class="head">
 <div class="eyebrow">Pricing</div>
 <h2>Straight packages, launch prices</h2>
-<p>Sample prices in INR. Anything custom is quoted after a 15-minute call.</p>
+<p>Introductory prices in INR. Anything custom is quoted after a 15-minute call.</p>
 </div>
 
 <div class="g3">
@@ -334,119 +334,23 @@ section{padding:56px 0}
 <section id="work">
 <div class="wrap">
 <div class="head">
-<div class="eyebrow">Selected work</div>
-<h2>Recent projects</h2>
-<p>Sample portfolio slots. These will be replaced with completed client projects.</p>
+<div class="eyebrow">Concept projects</div>
+<h2>See how Noirva builds</h2>
+<p>These are demo sites we designed to show our style. They are concepts, not real client work. Your project gets the same care.</p>
 </div>
 
 <div class="work">
-<a href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20want%20a%20website%20like%20the%20cafe%20project" target="_blank" rel="noopener">
-<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=80" alt="Cafe branding project">
-<span class="cap"><b>Cafe website and menu</b>Sample project: website and Instagram highlights</span>
+<a href="https://noirva-oss.github.io/glow-room-demo/" target="_blank" rel="noopener">
+<span class="badge">Live demo</span>
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1600&q=80" alt="Salon concept website">
+<span class="cap"><b>Salon website concept</b>Rate card, team, reviews and WhatsApp booking<br><u>View live demo &rarr;</u></span>
 </a>
-<a href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20want%20a%20brand%20kit%20like%20the%20fitness%20project" target="_blank" rel="noopener">
-<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80" alt="Fitness coach brand project">
-<span class="cap"><b>Fitness coach brand kit</b>Sample project: logo and eight edited reels</span>
+<a href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20want%20a%20cafe%20website" target="_blank" rel="noopener">
+<span class="badge soon">Coming soon</span>
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=80" alt="Cafe website concept">
+<span class="cap"><b>Cafe website concept</b>Menu, gallery and table booking<br><u>Want this for your cafe? &rarr;</u></span>
 </a>
-<a href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20want%20a%20social%20pack%20like%20the%20boutique%20project" target="_blank" rel="noopener">
-<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1600&q=80" alt="Boutique social media project">
-<span class="cap"><b>Boutique social pack</b>Sample project: 12 posts and product copy</span>
-</a>
-</div>
-</div>
-</section>
-
-<section id="faq">
-<div class="wrap faq">
-<div class="head">
-<div class="eyebrow">FAQ</div>
-<h2>Questions we get a lot</h2>
-</div>
-
-<details class="glass">
-<summary>How long does a website take?</summary>
-<p>A one-page site takes about five days. A five-page business site takes about 10 days, depending on how quickly you send your content and feedback.</p>
-</details>
-<details class="glass">
-<summary>How do payments work?</summary>
-<p>Pay 50% in advance to start and the remaining 50% on delivery. UPI and bank transfer are accepted.</p>
-</details>
-<details class="glass">
-<summary>What if I do not like the first draft?</summary>
-<p>Two revision rounds are included in every package, so the design can be adjusted to fit your business.</p>
-</details>
-<details class="glass">
-<summary>I have no logo and no content. Is that a problem?</summary>
-<p>No. We can design the logo and write the website text. You only need to explain what your business does and who it serves.</p>
-</details>
-<details class="glass">
-<summary>Do you work with clients in other cities?</summary>
-<p>Yes. The complete process can be managed through WhatsApp, email and video calls.</p>
-</details>
-</div>
-</section>
-
-<section id="contact" style="padding-top:0">
-<div class="wrap">
-<div class="band glass">
-<h2>Let's build something <span class="gold">worth showing off.</span></h2>
-<p>Send one message and get a free 15-minute consultation plus a fixed quote within 24 hours.</p>
-<div class="cta" style="justify-content:center">
-<a class="btn" href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20need%20a%20quote" target="_blank" rel="noopener">WhatsApp +91 70077 90978</a>
-<a class="btn gh" href="mailto:vaadi9777@gmail.com?subject=Project%20Enquiry%20for%20Noirva">Email us</a>
-</div>
-</div>
-</div>
-</section>
-</main>
-
-<a class="fab" href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20need%20a%20quote" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-<svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.39c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.79.98-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43-.14 0-.31-.01-.48-.01-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
-</a>
-
-<footer>
-<div class="wrap">
-<div class="fg">
-<div>
-<div class="logo"><i></i>NOIRVA</div>
-<p style="margin-top:14px;max-width:280px">A creative studio building websites, brands and content for businesses that want to look premium.</p>
-</div>
-
-<div>
-<h4>Services</h4>
-<ul>
-<li><a href="#services">Website Design</a></li>
-<li><a href="#services">Logo and Branding</a></li>
-<li><a href="#services">Social Media</a></li>
-<li><a href="#services">Video and Reels</a></li>
-</ul>
-</div>
-
-<div>
-<h4>Studio</h4>
-<ul>
-<li><a href="#process">Process</a></li>
-<li><a href="#pricing">Pricing</a></li>
-<li><a href="#work">Work</a></li>
-<li><a href="#faq">FAQ</a></li>
-</ul>
-</div>
-
-<div>
-<h4>Contact</h4>
-<ul>
-<li><a href="https://wa.me/917007790978?text=Hi%20Noirva" target="_blank" rel="noopener">+91 70077 90978</a></li>
-<li><a href="mailto:vaadi9777@gmail.com">vaadi9777@gmail.com</a></li>
-<li>Mon to Sat, 10am to 7pm IST</li>
-</ul>
-</div>
-</div>
-
-<div class="copy">
-<span>&copy; 2026 Noirva Studio. All rights reserved.</span>
-<span>Made in India</span>
-</div>
-</div>
-</footer>
-</body>
-</html>
+<a href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20want%20a%20gym%20or%20fitness%20website" target="_blank" rel="noopener">
+<span class="badge soon">Coming soon</span>
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80" alt="Fitness website concept">
+<span class="cap"><b>Fitness coach concept</b>Plans, transfor
