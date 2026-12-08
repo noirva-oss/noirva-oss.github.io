@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noirva | Websites, Branding, Social Media &amp; Video</title>
+<meta name="description" content="Noirva creates websites, branding, social content and videos for growing businesses.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{
+--bg:#07070a;--gold:#e8c468;--gold2:#f7e3a8;--gold3:#a9823a;
+--txt:#f3f1ec;--mute:#9b9aa4;--glass:rgba(255,255,255,.055);--line:rgba(255,255,255,.12)
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:
+radial-gradient(60% 50% at 78% 8%,rgba(232,196,104,.20),transparent 60%),
+radial-gradient(50% 45% at 8% 72%,rgba(169,130,58,.16),transparent 65%),var(--bg)}
+h1,h2,h3,.logo,.amt,.step em{font-family:Syne,sans-serif;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.gold{background:linear-gradient(100deg,var(--gold2),var(--gold),var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.glass{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:22px}
+.bar{background:linear-gradient(90deg,var(--gold3),var(--gold),var(--gold3));color:#140f03;text-align:center;font-size:12.5px;font-weight:700;padding:8px 14px;letter-spacing:.3px}
+header{position:sticky;top:0;z-index:20;background:rgba(7,7,10,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:800;font-size:22px;display:flex;align-items:center;gap:9px}
+.logo i{width:11px;height:11px;border-radius:50%;background:linear-gradient(140deg,var(--gold2),var(--gold3));box-shadow:0 0 14px rgba(232,196,104,.8)}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center;font-size:15px;font-weight:500;color:var(--mute)}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-block;font-weight:700;font-size:15px;padding:13px 26px;border-radius:999px;border:0;cursor:pointer;transition:.22s;background:linear-gradient(100deg,var(--gold2),var(--gold) 45%,var(--gold3));color:#140f03;box-shadow:0 10px 26px rgba(232,196,104,.22)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(232,196,104,.34)}
+.btn.sm{padding:10px 20px;font-size:14px}
+.btn.gh{background:rgba(255,255,255,.05);color:var(--txt);border:1px solid var(--line);box-shadow:none;backdrop-filter:blur(10px)}
+.btn.gh:hover{border-color:var(--gold);color:var(--gold)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:4px}
+.hero{padding:54px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.06fr .94fr;gap:44px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:var(--gold2);padding:7px 14px;border-radius:999px;background:rgba(232,196,104,.1);border:1px solid rgba(232,196,104,.3);margin-bottom:18px}
+.pill b{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.hero h1{font-size:clamp(36px,5.6vw,64px);font-weight:800}
+.hero .sub{font-size:17.5px;color:var(--mute);margin:20px 0 28px;max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.proof{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
+.proof span{font-size:12.5px;color:var(--mute);padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.proof span:before{content:"\2713";color:var(--gold);font-weight:800;margin-right:6px}
+.shot{position:relative;padding:14px}
+.shot>.glass{padding:14px;border-radius:26px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.shot img{width:100%;height:410px;object-fit:cover;border-radius:16px;filter:contrast(1.05) saturate(.9)}
+.chip{position:absolute;padding:13px 17px;font-size:13px;color:var(--txt);box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.chip b{display:block;font-family:Syne;font-size:21px;font-weight:800;color:var(--gold)}
+.c1{left:-10px;bottom:46px}
+.c2{right:-6px;top:40px}
+.marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.025);overflow:hidden}
+.marq .row{display:flex;gap:46px;padding:16px 0;white-space:nowrap;animation:slide 26s linear infinite;font-family:Syne;font-weight:700;font-size:15px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+.marq .row span{display:flex;align-items:center;gap:46px}
+.marq .row span:after{content:"\2726";color:var(--gold)}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:80px 0}
+.head{max-width:640px;margin:0 auto 44px;text-align:center}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.head h2{font-size:clamp(28px,4.2vw,44px);font-weight:700}
+.head p{color:var(--mute);margin-top:12px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:28px;transition:.25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:rgba(232,196,104,.45);background:rgba(255,255,255,.08)}
+.ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px;background:linear-gradient(140deg,rgba(232,196,104,.22),rgba(232,196,104,.05));border:1px solid rgba(232,196,104,.3)}
+.ic svg{width:23px;height:23px;stroke:var(--gold);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:20px;font-weight:700;margin-bottom:8px}
+.card p{color:var(--mute);font-size:15px}
+.card .from{display:block;margin-top:16px;font-weight:700;font-size:14px;color:var(--gold)}
+.step{padding:30px 26px}
+.step em{font-style:normal;font-size:42px;font-weight:800;display:block;margin-bottom:6px}
+.step h3{font-size:19px;margin-bottom:8px}
+.step p{color:var(--mute);font-size:15px}
+.price{display:flex;flex-direction:column;padding:30px 26px;position:relative;overflow:hidden}
+.price.pop{border-color:rgba(232,196,104,.55);background:linear-gradient(180deg,rgba(232,196,104,.13),rgba(255,255,255,.04))}
+.pop:before{content:"Most picked";position:absolute;top:16px;right:16px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#140f03;background:linear-gradient(100deg,var(--gold2),var(--gold3));padding:5px 11px;border-radius:999px}
+.price h3{color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-family:Manrope;font-size:12.5px}
+.amt{font-size:38px;font-weight:800;margin:10px 0 4px}
+.amt s{font-size:16px;color:var(--mute);font-weight:400;margin-left:8px;text-decoration:none}
+.price ul{list-style:none;margin:20px 0 24px;flex:1}
+.price li{padding:7px 0 7px 26px;position:relative;font-size:15px;color:#ddd9d1}
+.price li:before{content:"\2713";position:absolute;left:0;color:var(--gold);font-weight:800}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.work figure{overflow:hidden;position:relative;border-radius:22px;border:1px solid var(--line)}
+.work img{width:100%;height:230px;object-fit:cover;transition:.5s}
+.work figure:hover img{transform:scale(1.07)}
+.work figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px;font-size:13px;color:var(--mute);background:linear-gradient(transparent,rgba(7,7,10,.92) 55%);backdrop-filter:blur(2px)}
+.work figcaption b{display:block;color:var(--txt);font-family:Syne;font-size:17px;font-weight:700;margin-bottom:2px}
+.note{text-align:center;margin-top:20px;font-size:13px;color:var(--mute)}
+.faq{max-width:780px;margin:0 auto}
+details{padding:20px 24px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;font-size:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font-size:24px;font-weight:400;line-height:1}
+details[open] summary:after{content:"\2212"}
+details p{margin-top:12px;color:var(--mute);font-size:15px}
+.band{text-align:center;padding:62px 28px;border-radius:30px;position:relative;overflow:hidden}
+.band:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 120% at 50% 0%,rgba(232,196,104,.25),transparent 70%)}
+.band h2{font-size:clamp(28px,4.4vw,42px);font-weight:800}
+.band p{color:var(--mute);margin:14px auto 26px;max-width:520px}
+footer{border-top:1px solid var(--line);padding:56px 0 26px;font-size:14px;color:var(--mute);background:rgba(255,255,255,.02)}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px}
+footer h4{font-family:Syne;color:var(--txt);margin-bottom:14px;font-size:16px}
+footer li{list-style:none;margin-bottom:9px}
+footer a:hover{color:var(--gold)}
+.copy{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px}
+@media(max-width:880px){
+.burger{display:block}
+nav ul{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:18px;padding:22px;background:rgba(10,10,14,.97);border-bottom:1px solid var(--line)}
+nav ul.open{display:flex}
+.hero{padding:26px 0 40px}
+.hero .wrap{grid-template-columns:1fr;gap:26px}
+.hero .sub{font-size:16px;margin:14px 0 20px}
+.shot{padding:0}
+.shot img{height:200px}
+.c1{left:8px;bottom:-14px}
+.c2{display:none}
+.g3,.work{grid-template-columns:1fr}
+.fg{grid-template-columns:1fr 1fr}
+section{padding:56px 0}
+}
+@media(max-width:520px){
+.fg{grid-template-columns:1fr}
+.btn{width:100%;text-align:center}
+.hero h1{font-size:38px}
+}
+</style>
+</head>
+<body>
+<div class="bar">LAUNCH OFFER &mdash; 30% OFF FOR THE FIRST 5 CLIENTS &nbsp;&bull;&nbsp; FREE 15-MIN CONSULTATION</div>
+
+<header>
+<div class="wrap nav">
+<a href="#top" class="logo"><i></i>NOIRVA</a>
+<nav>
+<button class="burger" aria-label="Open menu" onclick="document.getElementById('m').classList.toggle('open')">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e8c468" stroke-width="2" stroke-linecap="round">
+<path d="M3 6h18M3 12h18M3 18h18"/>
+</svg>
+</button>
+<ul id="m" onclick="this.classList.remove('open')">
+<li><a href="#services">Services</a></li>
+<li><a href="#process">Process</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#work">Work</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a class="btn sm" href="#contact">Get a free quote</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+<div class="wrap">
+<div>
+<span class="pill"><b></b> Taking 3 new projects this month</span>
+<h1>Premium brands are <span class="gold">built, not borrowed.</span></h1>
+<p class="sub">Noirva designs websites, logos, social content and video for small businesses that want to look like the biggest name in their market. First draft in 3 days.</p>
+<div class="cta">
+<a class="btn" href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20need%20a%20free%20quote" target="_blank" rel="noopener">Get a free quote</a>
+<a class="btn gh" href="#work">See the work</a>
+</div>
+<div class="proof">
+<span>Reply in 24 hours</span>
+<span>50% advance only</span>
+<span>2 free revisions</span>
+</div>
+</div>
+
+<div class="shot">
+<div class="glass">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80" alt="Website design work on a laptop">
+</div>
+<div class="chip glass c1"><b>3 days</b>to your first draft</div>
+<div class="chip glass c2"><b>5.0</b>rating placeholder</div>
+</div>
+</div>
+</div>
+
+<div class="marq">
+<div class="row">
+<span>Web Design</span><span>Branding</span><span>Social Media</span><span>Video Editing</span><span>Copywriting</span><span>Local SEO</span>
+<span>Web Design</span><span>Branding</span><span>Social Media</span><span>Video Editing</span><span>Copywriting</span><span>Local SEO</span>
+</div>
+</div>
+
+<section id="services">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">What we do</div>
+<h2>One studio for your whole online presence</h2>
+<p>Take one service or bundle them. No lock-in contracts, no jargon, fixed prices before we start.</p>
+</div>
+
+<div class="g3">
+<div class="card glass">
+<div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+<h3>Website Design</h3>
+<p>Fast, mobile-first sites built to make visitors call, WhatsApp or buy.</p>
+<span class="from">From Rs 4,999</span>
+</div>
+
+<div class="card glass">
+<div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18"/></svg></div>
+<h3>Logo &amp; Branding</h3>
+<p>Logo, colour palette, fonts and a usage guide so everything looks consistent.</p>
+<span class="from">From Rs 1,999</span>
+</div>
+
+<div class="card glass">
+<div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></div>
+<h3>Social Media</h3>
+<p>Monthly calendar, designed posts and captions so your page never goes quiet.</p>
+<span class="from">From Rs 3,999 / month</span>
+</div>
+
+<div class="card glass">
+<div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div>
+<h3>Video &amp; Reels</h3>
+<p>Clean cuts, captions, music and hooks built for Instagram and YouTube.</p>
+<span class="from">From Rs 299 / reel</span>
+</div>
+
+<div class="card glass">
+<div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M14 6l4 4"/></svg></div>
+<h3>Content Writing</h3>
+<p>Website copy, blogs and product descriptions written to sell, not to fill space.</p>
+<span class="from">From Rs 0.50 / word</span>
+</div>
+
+<div class="card glass">
+<div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></div>
+<h3>Local SEO</h3>
+<p>Google Business Profile setup and on-page SEO so nearby customers find you.</p>
+<span class="from">From Rs 2,499</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="process">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">How it works</div>
+<h2>Three steps, zero confusion</h2>
+<p>You always know the price, the deadline and what happens next.</p>
+</div>
+
+<div class="g3">
+<div class="step glass">
+<em class="gold">01</em>
+<h3>Tell us what you need</h3>
+<p>WhatsApp us. We reply within 24 hours with a fixed quote and timeline.</p>
+</div>
+<div class="step glass">
+<em class="gold">02</em>
+<h3>We build the first draft</h3>
+<p>Pay 50% to begin. Your first draft lands in about 3 days for review.</p>
+</div>
+<div class="step glass">
+<em class="gold">03</em>
+<h3>Revise and launch</h3>
+<p>Two revision rounds included. Pay the balance only when you are happy.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="pricing">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">Pricing</div>
+<h2>Straight packages, launch prices</h2>
+<p>Sample prices in INR. Anything custom is quoted after a 15-minute call.</p>
+</div>
+
+<div class="g3">
+<div class="price glass">
+<h3>Starter</h3>
+<div class="amt gold">Rs 4,999<s>one-time</s></div>
+<p style="color:var(--mute);font-size:15px">For a clean first presence online.</p>
+<ul>
+<li>1-page website</li>
+<li>Mobile optimised</li>
+<li>WhatsApp and call buttons</li>
+<li>Delivery in 5 days</li>
+</ul>
+<a class="btn gh" href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20am%20interested%20in%20the%20Starter%20package" target="_blank" rel="noopener">Choose Starter</a>
+</div>
+
+<div class="price glass pop">
+<h3>Business</h3>
+<div class="amt gold">Rs 12,999<s>one-time</s></div>
+<p style="color:var(--mute);font-size:15px">For businesses that want enquiries.</p>
+<ul>
+<li>5-page website</li>
+<li>Logo and brand palette</li>
+<li>Google Business Profile</li>
+<li>Basic on-page SEO</li>
+<li>Delivery in 10 days</li>
+</ul>
+<a class="btn" href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20am%20interested%20in%20the%20Business%20package" target="_blank" rel="noopener">Choose Business</a>
+</div>
+
+<div class="price glass">
+<h3>Growth</h3>
+<div class="amt gold">Rs 7,999<s>per month</s></div>
+<p style="color:var(--mute);font-size:15px">For steady monthly visibility.</p>
+<ul>
+<li>12 designed posts and captions</li>
+<li>4 reels edited</li>
+<li>Monthly content calendar</li>
+<li>Performance report</li>
+</ul>
+<a class="btn gh" href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20am%20interested%20in%20the%20Growth%20package" target="_blank" rel="noopener">Choose Growth</a>
+</div>
+</div>
+
+<p class="note">Prices are introductory and may change according to the project requirements.</p>
+</div>
+</section>
+
+<section id="work">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">Selected work</div>
+<h2>Recent projects</h2>
+<p>Sample portfolio slots. These will be replaced with completed client projects.</p>
+</div>
+
+<div class="work">
+<figure>
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=80" alt="Cafe branding project">
+<figcaption><b>Cafe website and menu</b>Sample project: website and Instagram highlights</figcaption>
+</figure>
+<figure>
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80" alt="Fitness coach brand project">
+<figcaption><b>Fitness coach brand kit</b>Sample project: logo and eight edited reels</figcaption>
+</figure>
+<figure>
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1600&q=80" alt="Boutique social media project">
+<figcaption><b>Boutique social pack</b>Sample project: 12 posts and product copy</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap faq">
+<div class="head">
+<div class="eyebrow">FAQ</div>
+<h2>Questions we get a lot</h2>
+</div>
+
+<details class="glass">
+<summary>How long does a website take?</summary>
+<p>A one-page site takes about five days. A five-page business site takes about 10 days, depending on how quickly you send your content and feedback.</p>
+</details>
+<details class="glass">
+<summary>How do payments work?</summary>
+<p>Pay 50% in advance to start and the remaining 50% on delivery. UPI and bank transfer are accepted.</p>
+</details>
+<details class="glass">
+<summary>What if I do not like the first draft?</summary>
+<p>Two revision rounds are included in every package, so the design can be adjusted to fit your business.</p>
+</details>
+<details class="glass">
+<summary>I have no logo and no content. Is that a problem?</summary>
+<p>No. We can design the logo and write the website text. You only need to explain what your business does and who it serves.</p>
+</details>
+<details class="glass">
+<summary>Do you work with clients in other cities?</summary>
+<p>Yes. The complete process can be managed through WhatsApp, email and video calls.</p>
+</details>
+</div>
+</section>
+
+<section id="contact" style="padding-top:0">
+<div class="wrap">
+<div class="band glass">
+<h2>Let's build something <span class="gold">worth showing off.</span></h2>
+<p>Send one message and get a free 15-minute consultation plus a fixed quote within 24 hours.</p>
+<div class="cta" style="justify-content:center">
+<a class="btn" href="https://wa.me/917007790978?text=Hi%20Noirva%2C%20I%20need%20a%20quote" target="_blank" rel="noopener">WhatsApp +91 70077 90978</a>
+<a class="btn gh" href="mailto:vaadi9777@gmail.com?subject=Project%20Enquiry%20for%20Noirva">Email us</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="fg">
+<div>
+<div class="logo"><i></i>NOIRVA</div>
+<p style="margin-top:14px;max-width:280px">A creative studio building websites, brands and content for businesses that want to look premium.</p>
+</div>
+
+<div>
+<h4>Services</h4>
+<ul>
+<li><a href="#services">Website Design</a></li>
+<li><a href="#services">Logo and Branding</a></li>
+<li><a href="#services">Social Media</a></li>
+<li><a href="#services">Video and Reels</a></li>
+</ul>
+</div>
+
+<div>
+<h4>Studio</h4>
+<ul>
+<li><a href="#process">Process</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#work">Work</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+</div>
+
+<div>
+<h4>Contact</h4>
+<ul>
+<li><a href="https://wa.me/917007790978?text=Hi%20Noirva" target="_blank" rel="noopener">+91 70077 90978</a></li>
+<li><a href="mailto:vaadi9777@gmail.com">vaadi9777@gmail.com</a></li>
+<li>Mon to Sat, 10am to 7pm IST</li>
+</ul>
+</div>
+</div>
+
+<div class="copy">
+<span>&copy; 2026 Noirva Studio. All rights reserved.</span>
+<span>Made in India</span>
+</div>
+</div>
+</footer>
+</body>
+</html>
